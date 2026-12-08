@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lexend:wght@400;700&display=swap');
+/* 1. The fonts: Google Fonts → pick a heading font AND a body font → "Get embed code" → @import.
+      Paste its @import line above (it must stay the FIRST line of the file),
+      then put each font's name in --heading-font and --body-font below. */
+
+/* 2. Your palette: replace these with your Adobe Color hex codes. */
+:root {
+    --background: #6F7A9C;  /* the page */
+    --text:       #FFF4E0;  /* writing */
+    --accent:     #F8F9FA;  /* headings, links, etc. */
+
+    --heading-font: "Bebas Neue", sans-serif;  /* REPLACE: your heading font, from Google Fonts */
+    --body-font:    "Lexend", sans-serif;      /* your body font, from Google Fonts */
+}
+
+/* 3. Below here, use the names: no hex codes, no font names. */
+body {
+    max-width: 800px;  /* a readable line length */
+    margin: auto;      /* centered in the window */
+    padding: 20px;     /* never touching the edges */
+  Background-color: url("media/Starry-Night.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  Opacity: 0.7;
+}
+
+h1, h2, h3, h4 {
+    color: var(--accent);
+    font-family: var(--heading-font);
+}
+
+h1 {
+    font-size: 40px;
+    color: var(--accent);
+}
+
+a:hover {
+    color: var(--text);  /* changes color when your pointer's over it */
+}
+
+
+
